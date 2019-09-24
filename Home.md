@@ -1,1 +1,2 @@
-[We know what we do](https://github.com/ionutmandra/thesystem/wiki/We-know-what-we-do)
+[We know what we do](https://github.com/ionutmandra/thesystem/wiki/2.-We-know-what-we-do)
+[How system look like](https://github.com/ionutmandra/thesystem/wiki/1.-How-many-systems-look-like)
