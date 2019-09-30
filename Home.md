@@ -9,8 +9,9 @@ Project details [Requirements, Budget, Resources, Timeline ... ] ->
 Upfront planning (when most of constraints are clear) vs Agile (less initial planning, iterate, adjust)  
 
 **Zoom 2 - Architecture**:  
-Level 0 - inside organisation  
-* ? How system integrates with other organisation systems (Enterprise integration patterns
+*  Enterprise level - Enterprise Integration Patterns (Enterprise Integration Patterns: Designing, Building, and Deploying Messaging Solutions 1st Edition)  
+* Application level - Patterns of Enterprise Application Architecture
+
 Level 1 - decisions:
 * ? Hosting / platform: Cloud, On premise, Hybrid
 * ? How many systems (1 monolith, more smaller systems working together?)  
